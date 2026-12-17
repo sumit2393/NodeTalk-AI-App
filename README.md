@@ -9,7 +9,7 @@ NodeTalk is a production-grade multi-tenant SaaS platform that enables non-techn
 <div align="center">
  <!--  <img src="docs/screenshots/login.png" alt="NodeTalk login screen" width="280" /> -->
   <img src="docs/screenshots/dashboard.png" alt="NodeTalk dashboard" width="280" />
-  <img src="docs/screenshots/datasource.png" alt="NodeTalk upload flow" width="280" />
+  <!-- <img src="docs/screenshots/datasource.png" alt="NodeTalk upload flow" width="280" /> -->
    <img src="docs/screenshots/chatscreen.png" alt="NodeTalk chat" width="280" />
 </div>
 
