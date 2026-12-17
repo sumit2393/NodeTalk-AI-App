@@ -51,7 +51,6 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
             mainAxisAlignment: MainAxisAlignment.center,
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              // Logo
               Text(
                 'NodeTalk',
                 style: GoogleFonts.poppins(
